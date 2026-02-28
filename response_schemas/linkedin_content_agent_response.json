@@ -1,0 +1,36 @@
+{
+  "agent_name": "LinkedIn Content Agent",
+  "agent_id": "69a2b277e11595840592fabf",
+  "description": "Generates 7 days of LinkedIn posts with professional tone, long-form captions, industry hashtags, and B2B-optimized posting times",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "platform": "string",
+    "posts": [
+      {
+        "day": "string",
+        "date": "string",
+        "caption": "string",
+        "hashtags": ["string"],
+        "posting_time": "string",
+        "content_type": "string",
+        "engagement_hook": "string"
+      }
+    ]
+  },
+  "example_response": {
+    "platform": "LinkedIn",
+    "posts": [
+      {
+        "day": "Monday",
+        "date": "2026-03-02",
+        "caption": "sample string",
+        "hashtags": ["#SampleHashtag"],
+        "posting_time": "9:00 AM EST",
+        "content_type": "text",
+        "engagement_hook": "sample string"
+      }
+    ]
+  }
+}

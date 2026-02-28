@@ -1,0 +1,40 @@
+{
+  "agent_name": "Instagram Content Agent",
+  "agent_id": "69a2b2788dd7affd17fe916a",
+  "description": "Generates 7 days of Instagram posts with visual-first captions, story/reel concepts, hashtag clusters, carousel ideas, and peak engagement times",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "platform": "string",
+    "posts": [
+      {
+        "day": "string",
+        "date": "string",
+        "caption": "string",
+        "hashtags": ["string"],
+        "posting_time": "string",
+        "content_type": "string",
+        "carousel_slides": ["string"],
+        "visual_concept": "string",
+        "engagement_hook": "string"
+      }
+    ]
+  },
+  "example_response": {
+    "platform": "Instagram",
+    "posts": [
+      {
+        "day": "Monday",
+        "date": "2026-03-02",
+        "caption": "sample string",
+        "hashtags": ["#SampleHashtag"],
+        "posting_time": "11:00 AM EST",
+        "content_type": "post",
+        "carousel_slides": [],
+        "visual_concept": "sample string",
+        "engagement_hook": "sample string"
+      }
+    ]
+  }
+}

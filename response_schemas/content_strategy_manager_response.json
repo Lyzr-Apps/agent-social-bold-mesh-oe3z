@@ -1,0 +1,130 @@
+{
+  "agent_name": "Content Strategy Manager",
+  "agent_id": "69a2b28f066df7573dd9762b",
+  "description": "Coordinates the three platform sub-agents, distributes the content brief, and aggregates all platform outputs into a unified 7-day content calendar with posting schedule",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "strategy_summary": "string",
+    "week_start_date": "string",
+    "platforms": {
+      "linkedin": {
+        "platform": "string",
+        "posts": [
+          {
+            "day": "string",
+            "date": "string",
+            "caption": "string",
+            "hashtags": [
+              "string"
+            ],
+            "posting_time": "string",
+            "content_type": "string",
+            "engagement_hook": "string"
+          }
+        ]
+      },
+      "twitter": {
+        "platform": "string",
+        "posts": [
+          {
+            "day": "string",
+            "date": "string",
+            "caption": "string",
+            "hashtags": [
+              "string"
+            ],
+            "posting_time": "string",
+            "content_type": "string",
+            "thread_tweets": [
+              "string"
+            ],
+            "engagement_hook": "string"
+          }
+        ]
+      },
+      "instagram": {
+        "platform": "string",
+        "posts": [
+          {
+            "day": "string",
+            "date": "string",
+            "caption": "string",
+            "hashtags": [
+              "string"
+            ],
+            "posting_time": "string",
+            "content_type": "string",
+            "carousel_slides": [
+              "string"
+            ],
+            "visual_concept": "string",
+            "engagement_hook": "string"
+          }
+        ]
+      }
+    }
+  },
+  "example_response": {
+    "strategy_summary": "sample string",
+    "week_start_date": "sample string",
+    "platforms": {
+      "linkedin": {
+        "platform": "sample string",
+        "posts": [
+          {
+            "day": "sample string",
+            "date": "sample string",
+            "caption": "sample string",
+            "hashtags": [
+              "sample string"
+            ],
+            "posting_time": "sample string",
+            "content_type": "sample string",
+            "engagement_hook": "sample string"
+          }
+        ]
+      },
+      "twitter": {
+        "platform": "sample string",
+        "posts": [
+          {
+            "day": "sample string",
+            "date": "sample string",
+            "caption": "sample string",
+            "hashtags": [
+              "sample string"
+            ],
+            "posting_time": "sample string",
+            "content_type": "sample string",
+            "thread_tweets": [
+              "sample string"
+            ],
+            "engagement_hook": "sample string"
+          }
+        ]
+      },
+      "instagram": {
+        "platform": "sample string",
+        "posts": [
+          {
+            "day": "sample string",
+            "date": "sample string",
+            "caption": "sample string",
+            "hashtags": [
+              "sample string"
+            ],
+            "posting_time": "sample string",
+            "content_type": "sample string",
+            "carousel_slides": [
+              "sample string"
+            ],
+            "visual_concept": "sample string",
+            "engagement_hook": "sample string"
+          }
+        ]
+      }
+    }
+  }
+}

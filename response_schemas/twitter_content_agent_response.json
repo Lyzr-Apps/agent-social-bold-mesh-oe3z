@@ -1,0 +1,38 @@
+{
+  "agent_name": "Twitter Content Agent",
+  "agent_id": "69a2b2776a12526be6e07066",
+  "description": "Generates 7 days of Twitter posts with concise punchy copy, trending hashtags, engagement hooks, thread suggestions, and optimal tweet times",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "platform": "string",
+    "posts": [
+      {
+        "day": "string",
+        "date": "string",
+        "caption": "string",
+        "hashtags": ["string"],
+        "posting_time": "string",
+        "content_type": "string",
+        "thread_tweets": ["string"],
+        "engagement_hook": "string"
+      }
+    ]
+  },
+  "example_response": {
+    "platform": "Twitter",
+    "posts": [
+      {
+        "day": "Monday",
+        "date": "2026-03-02",
+        "caption": "sample string",
+        "hashtags": ["#SampleHashtag"],
+        "posting_time": "12:00 PM EST",
+        "content_type": "tweet",
+        "thread_tweets": [],
+        "engagement_hook": "sample string"
+      }
+    ]
+  }
+}

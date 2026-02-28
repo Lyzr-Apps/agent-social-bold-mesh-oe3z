@@ -1,0 +1,85 @@
+{
+  "workflow_name": "SocialFlow AI Social Media Content Studio",
+  "workflow_description": "Multi-platform social media content generation studio with a manager agent coordinating LinkedIn, Twitter, and Instagram content creation, plus a visual concept agent for image generation",
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "Content Brief",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "manager_agent",
+      "type": "Agent",
+      "label": "Content Strategy Manager",
+      "nodeCategory": "agent",
+      "agent_id": "69a2b28f066df7573dd9762b",
+      "agent_name": "Content Strategy Manager",
+      "is_manager": true,
+      "managed_agents": [
+        "69a2b277e11595840592fabf",
+        "69a2b2776a12526be6e07066",
+        "69a2b2788dd7affd17fe916a"
+      ]
+    },
+    {
+      "id": "linkedin_agent",
+      "type": "Agent",
+      "label": "LinkedIn Content Agent",
+      "nodeCategory": "agent",
+      "agent_id": "69a2b277e11595840592fabf",
+      "agent_name": "LinkedIn Content Agent",
+      "is_sub_agent": true,
+      "parent_agent": "69a2b28f066df7573dd9762b"
+    },
+    {
+      "id": "twitter_agent",
+      "type": "Agent",
+      "label": "Twitter Content Agent",
+      "nodeCategory": "agent",
+      "agent_id": "69a2b2776a12526be6e07066",
+      "agent_name": "Twitter Content Agent",
+      "is_sub_agent": true,
+      "parent_agent": "69a2b28f066df7573dd9762b"
+    },
+    {
+      "id": "instagram_agent",
+      "type": "Agent",
+      "label": "Instagram Content Agent",
+      "nodeCategory": "agent",
+      "agent_id": "69a2b2788dd7affd17fe916a",
+      "agent_name": "Instagram Content Agent",
+      "is_sub_agent": true,
+      "parent_agent": "69a2b28f066df7573dd9762b"
+    },
+    {
+      "id": "visual_agent",
+      "type": "Agent",
+      "label": "Visual Concept Agent",
+      "nodeCategory": "agent",
+      "agent_id": "69a2b29ee11595840592fac1",
+      "agent_name": "Visual Concept Agent",
+      "is_image_agent": true,
+      "image_output_config": {
+        "model": "dall-e-3"
+      }
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Content Calendar Output",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    { "source": "input_node", "target": "manager_agent" },
+    { "source": "manager_agent", "target": "linkedin_agent" },
+    { "source": "manager_agent", "target": "twitter_agent" },
+    { "source": "manager_agent", "target": "instagram_agent" },
+    { "source": "manager_agent", "target": "visual_agent" },
+    { "source": "linkedin_agent", "target": "output_node" },
+    { "source": "twitter_agent", "target": "output_node" },
+    { "source": "instagram_agent", "target": "output_node" },
+    { "source": "visual_agent", "target": "output_node" }
+  ]
+}

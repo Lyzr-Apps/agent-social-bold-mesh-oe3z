@@ -1,0 +1,28 @@
+{
+  "agent_name": "Visual Concept Agent",
+  "agent_id": "69a2b29ee11595840592fac1",
+  "description": "Generates AI images and video storyboard visuals for selected posts across all platforms, including thumbnail concepts and animation descriptions",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "visual_description": "string",
+    "style_notes": "string",
+    "platform_optimization": "string",
+    "suggested_dimensions": "string"
+  },
+  "example_response": {
+    "visual_description": "sample string",
+    "style_notes": "sample string",
+    "platform_optimization": "sample string",
+    "suggested_dimensions": "sample string"
+  },
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/image.png"
+      }
+    ]
+  }
+}
